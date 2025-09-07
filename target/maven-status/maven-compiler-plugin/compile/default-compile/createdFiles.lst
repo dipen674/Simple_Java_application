@@ -1,1 +1,3 @@
-com/example/web/HelloServlet.class
+com/example/web/RoadmapServlet.class
+com/example/web/DevOpsOverviewServlet.class
+com/example/web/ToolsServlet.class
